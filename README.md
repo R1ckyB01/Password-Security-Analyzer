@@ -34,9 +34,6 @@ Caps (applied last): common passwords max 39, any pattern max 69.
 | qwerty!Aa1xyz | 69 | Moderate |
 | Xk9#mQ2$vL7! | 100 | Strong |
 
-## Demo
-See `screenshots/` and the demo video.
-
 ## Limitations
 Small hardcoded common list (33 entries), no breach or reuse detection,
 limited edge-case handling.
